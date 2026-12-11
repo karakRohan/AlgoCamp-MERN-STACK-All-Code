@@ -13,7 +13,6 @@ const bot = new TelegramBot(process.env.TELEGRAM_TOKEN, {polling: true});
 //     bot.sendMessage(option.chat.id,"Hello! This is a Joke Bot. Currently under development.");
 // })
 
-
 bot.onText(/\joke/,async (option)=>{
     const response=await axios.get('https://official-joke-api.appspot.com/random_joke');
 
